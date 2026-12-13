@@ -41,3 +41,7 @@ Use an authorized copy of the source dataset.
 
 ## Project Status
 End-to-end retail data processing with data quality checks and monitoring.
+
+## Grafana Dashboard
+
+![Grafana Dashboard](docs/images/grafana.PNG)
