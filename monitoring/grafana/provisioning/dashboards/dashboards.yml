@@ -1,0 +1,10 @@
+apiVersion: 1
+providers:
+  - name: Retail Pipeline
+    orgId: 1
+    folder: Retail Data Platform
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

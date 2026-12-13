@@ -1,0 +1,20 @@
+groups:
+  - name: retail-platform
+    rules:
+      - alert: MonitoringTargetDown
+        expr: up == 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "A monitoring target is down"
+          description: "Prometheus cannot scrape {{ $labels.job }} at {{ $labels.instance }}."
+
+      - alert: RetailQuarantineRatioHigh
+        expr: retail_quarantine_ratio > 0.05
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Retail pipeline quarantine ratio is above 5%"
+          description: "Current quarantine ratio is {{ $value }}."
